@@ -1,0 +1,626 @@
+{
+  "origin": "https://shadcn-nextjs-aidesk-app-template.vercel.app",
+  "capturedAt": "2026-10-17T09:52:34.738Z",
+  "configurationModule": 30629,
+  "fontStylesheet": {
+    "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/chunks/0r2.jozp_hfsb.css",
+    "type": "stylesheet",
+    "sha256": "08f8bae80b908ae796d9041b90549e3250afa12cae7416e3fcc7e946c2519ddd",
+    "file": "assets/08f8bae80b908ae796d9041b90549e3250afa12cae7416e3fcc7e946c2519ddd.css",
+    "contentType": "text/css; charset=utf-8"
+  },
+  "utilityStylesheet": {
+    "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/chunks/023w_~9.ys6qq.css",
+    "type": "stylesheet",
+    "sha256": "1928250024729de52a781eb36037ea5b842de0c5a40d5d0738ce5991bce9654b",
+    "file": "assets/1928250024729de52a781eb36037ea5b842de0c5a40d5d0738ce5991bce9654b.css",
+    "contentType": "text/css; charset=utf-8"
+  },
+  "fonts": [
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/GeistPixel_Circle.p.08kj2k4jxi.q8.woff2",
+      "file": "fonts/eb52582a433e572688338d51b894852bef0bd9f18a296616d779051a225f904d.woff2",
+      "sha256": "eb52582a433e572688338d51b894852bef0bd9f18a296616d779051a225f904d",
+      "bytes": 28044
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/GeistPixel_Grid.p.0w7sol7._a_4c.woff2",
+      "file": "fonts/09dc3ba58829d5fa7d501114eb36c43f880c0e960788cce1cc643ade5f5ad76d.woff2",
+      "sha256": "09dc3ba58829d5fa7d501114eb36c43f880c0e960788cce1cc643ade5f5ad76d",
+      "bytes": 28368
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/GeistPixel_Square.p.0swnkg-c.zst7.woff2",
+      "file": "fonts/80887afede26bc861e92dbfbb17a775d769e46e7c84f336b1c9f17959f60606d.woff2",
+      "sha256": "80887afede26bc861e92dbfbb17a775d769e46e7c84f336b1c9f17959f60606d",
+      "bytes": 28540
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/GeistPixel_Line.p.0gy4lfw5evbyo.woff2",
+      "file": "fonts/5dfb755f0b23f4f5a369063564ca08fb551c9357bc51e0adcd5fc4eb293129e4.woff2",
+      "sha256": "5dfb755f0b23f4f5a369063564ca08fb551c9357bc51e0adcd5fc4eb293129e4",
+      "bytes": 18120
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/GeistPixel_Triangle.p.01k52ll91s9nd.woff2",
+      "file": "fonts/48abafa5c36610ac61f60bedeab4fc5c553095d2e67d3d8cc3c632cfacd1cb59.woff2",
+      "sha256": "48abafa5c36610ac61f60bedeab4fc5c553095d2e67d3d8cc3c632cfacd1cb59",
+      "bytes": 28760
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/fef07dbb0973bf53-s.12tyk43_3sh9u.woff2",
+      "file": "fonts/b7a545bbb08256bd809f11cfe66d88da3e22d169ea4407737b1ef0ec1ed3d791.woff2",
+      "sha256": "b7a545bbb08256bd809f11cfe66d88da3e22d169ea4407737b1ef0ec1ed3d791",
+      "bytes": 7252
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/53b9e256198e5412-s.0-wfv7uh4i7h9.woff2",
+      "file": "fonts/f689f638f29fff460a2d5749edb5d5c38d7bef0389f32032d871f23fc6ebb008.woff2",
+      "sha256": "f689f638f29fff460a2d5749edb5d5c38d7bef0389f32032d871f23fc6ebb008",
+      "bytes": 7968
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/8a480f0b521d4e75-s.0jzbimsg8vl84.woff2",
+      "file": "fonts/6129fc8571c3e0cb0a4c41f5160c974a843b055009dc4ad8858bd808e18a2d86.woff2",
+      "sha256": "6129fc8571c3e0cb0a4c41f5160c974a843b055009dc4ad8858bd808e18a2d86",
+      "bytes": 14900
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/797e433ab948586e-s.p.08e28id.o-okb.woff2",
+      "file": "fonts/5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b.woff2",
+      "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+      "bytes": 23108
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.09~u27dqhyhd6.woff2",
+      "file": "fonts/9b6f5ff45b278c744b5f379a2c4ecbaf858a842b8eaf82ac8d21b699ca16c608.woff2",
+      "sha256": "9b6f5ff45b278c744b5f379a2c4ecbaf858a842b8eaf82ac8d21b699ca16c608",
+      "bytes": 29288
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/6306c77e7c8268e4-s.0rhz0arwfsn~5.woff2",
+      "file": "fonts/d67e4a94ba498635f764ddca7d1ec4271f5642f032eb24b426764480f66f8497.woff2",
+      "sha256": "d67e4a94ba498635f764ddca7d1ec4271f5642f032eb24b426764480f66f8497",
+      "bytes": 5892
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/5ce348bf30bf5439-s.0zgw-jeven.3w.woff2",
+      "file": "fonts/e27f657e38d52887baa3b6b2f812bef93dfdd356f0810e40edd4ee284cc7e9f6.woff2",
+      "sha256": "e27f657e38d52887baa3b6b2f812bef93dfdd356f0810e40edd4ee284cc7e9f6",
+      "bytes": 6204
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/7178b3e590c64307-s.0nx0ww8fni_q3.woff2",
+      "file": "fonts/58a6b173d5ca1dec92166ea3c6cb1a84a4144556d10928ac14e8e6b40e4787bd.woff2",
+      "sha256": "58a6b173d5ca1dec92166ea3c6cb1a84a4144556d10928ac14e8e6b40e4787bd",
+      "bytes": 16540
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/7d817b4c03b0c5f1-s.0l76wvqk9d84w.woff2",
+      "file": "fonts/16e1d48b6dd29eb240aec5db36184eb182933c082cd43de7f35af686d58087d2.woff2",
+      "sha256": "16e1d48b6dd29eb240aec5db36184eb182933c082cd43de7f35af686d58087d2",
+      "bytes": 7728
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/bbc41e54d2fcbd21-s.0k4k9394f2q-k.woff2",
+      "file": "fonts/745994b5cd950ec201b66526375f057d540847cccfc70f4f24f5f571d26d3923.woff2",
+      "sha256": "745994b5cd950ec201b66526375f057d540847cccfc70f4f24f5f571d26d3923",
+      "bytes": 14712
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/4fa387ec64143e14-s.0wkzw~je483f-.woff2",
+      "file": "fonts/75b3bedbebc35f347c0ae3b416aa871941555357e7b0f83767eb5987875589ed.woff2",
+      "sha256": "75b3bedbebc35f347c0ae3b416aa871941555357e7b0f83767eb5987875589ed",
+      "bytes": 12872
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "file": "fonts/468d56b6b25b05b70190b6c233d773f6f1770e8579827ce022a57f03fa8002fb.woff2",
+      "sha256": "468d56b6b25b05b70190b6c233d773f6f1770e8579827ce022a57f03fa8002fb",
+      "bytes": 36980
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/f7aa21714c1c53f8-s.p.0bhxxck2.9j91.woff2",
+      "file": "fonts/8330490a01c60c196eae00b823de8102275aaa5862e7b76a7af21b8745338928.woff2",
+      "sha256": "8330490a01c60c196eae00b823de8102275aaa5862e7b76a7af21b8745338928",
+      "bytes": 20184
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/5476f68d60460930-s.0wxq9webf.ew4.woff2",
+      "file": "fonts/46dd4cdca58c26ae87cc6927657bf83b2e8abfc39ffd0ab176e301a8d28d22bf.woff2",
+      "sha256": "46dd4cdca58c26ae87cc6927657bf83b2e8abfc39ffd0ab176e301a8d28d22bf",
+      "bytes": 19044
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/ad66f9afd8947f86-s.11u06r12fd6v_.woff2",
+      "file": "fonts/a2e2c783ca6f9c20486e81e72a279203e86730bbf8f01ff6a5ee9dbd09e1c271.woff2",
+      "sha256": "a2e2c783ca6f9c20486e81e72a279203e86730bbf8f01ff6a5ee9dbd09e1c271",
+      "bytes": 11272
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/c3cb240f9c892514-s.163v2i5cux7-c.woff2",
+      "file": "fonts/219b02c7d8884817d3d6ad4c8771f2c000ce4c5669a67ef4e2e5617ffa25c4cc.woff2",
+      "sha256": "219b02c7d8884817d3d6ad4c8771f2c000ce4c5669a67ef4e2e5617ffa25c4cc",
+      "bytes": 18192
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/9c72aa0f40e4eef8-s.0m6w47a4e5dy9.woff2",
+      "file": "fonts/aebf2ab4a4ce6810d73c1ac7be7cafb4e5ec4cee2d6db5fb3e09691747ec4bd6.woff2",
+      "sha256": "aebf2ab4a4ce6810d73c1ac7be7cafb4e5ec4cee2d6db5fb3e09691747ec4bd6",
+      "bytes": 18744
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/2c55a0e60120577a-s.0bjc5tiuqdqro.woff2",
+      "file": "fonts/fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5.woff2",
+      "sha256": "fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5",
+      "bytes": 25844
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/400bf8aa837fcb7e-s.0end3qt1tw3rz.woff2",
+      "file": "fonts/f153aa07c1b16fbb12391c2512860c97819a0a9fd014f338b2b3f12496479d13.woff2",
+      "sha256": "f153aa07c1b16fbb12391c2512860c97819a0a9fd014f338b2b3f12496479d13",
+      "bytes": 10228
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2",
+      "file": "fonts/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4.woff2",
+      "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "bytes": 48432
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/cc545e633e20c56d-s.0dza.stei.9v7.woff2",
+      "file": "fonts/af7486955880be1c2b972e9c766acffb776768d669b6576ed9a0919ce72e7ca6.woff2",
+      "sha256": "af7486955880be1c2b972e9c766acffb776768d669b6576ed9a0919ce72e7ca6",
+      "bytes": 12064
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/71b036adf157cdcf-s.03nf~dfjdkf~..woff2",
+      "file": "fonts/3edf363dbf9d5fa0cdc784ae2b431a8a4152f4055a8a8858028c0bd668808273.woff2",
+      "sha256": "3edf363dbf9d5fa0cdc784ae2b431a8a4152f4055a8a8858028c0bd668808273",
+      "bytes": 9084
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/13bf9871fe164e7f-s.0s19wthhh_6~m.woff2",
+      "file": "fonts/992eea2f70210457ddd1196de4df3240919ffe068ad188c79d985fba4565d3bf.woff2",
+      "sha256": "992eea2f70210457ddd1196de4df3240919ffe068ad188c79d985fba4565d3bf",
+      "bytes": 2020
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/3fe682a82f50d426-s.09q3q1i5159bl.woff2",
+      "file": "fonts/7db7affbce1fdee69c1ffc2641bbca289b049867f524c9d861fe35ab6670bf29.woff2",
+      "sha256": "7db7affbce1fdee69c1ffc2641bbca289b049867f524c9d861fe35ab6670bf29",
+      "bytes": 15204
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/2bbe8d2671613f1f-s.067x_6k0k23tk.woff2",
+      "file": "fonts/8db00ff46c67b22cda8bed865acf7077651cac8d2841d5b40980556b48961931.woff2",
+      "sha256": "8db00ff46c67b22cda8bed865acf7077651cac8d2841d5b40980556b48961931",
+      "bytes": 10280
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/89b21bb081cb7469-s.0gfhww.tctz1o.woff2",
+      "file": "fonts/1390e86cc2823e759358918c01c4fcc1b6e4f01bca915bdbeb6d68eb5c244405.woff2",
+      "sha256": "1390e86cc2823e759358918c01c4fcc1b6e4f01bca915bdbeb6d68eb5c244405",
+      "bytes": 7468
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/1bffadaabf893a1e-s.16ipb6fqu393i.woff2",
+      "file": "fonts/a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2.woff2",
+      "sha256": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2",
+      "bytes": 85272
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/8c2eb9ceedecfc8e-s.p.0oeo8epbafgia.woff2",
+      "file": "fonts/6b102ab35aa1f2b315788bb4853434ed1e52137603bf7a3da71a682276748d45.woff2",
+      "sha256": "6b102ab35aa1f2b315788bb4853434ed1e52137603bf7a3da71a682276748d45",
+      "bytes": 37792
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/70bc3e132a0a741e-s.p.1409xf.ylxg8g.woff2",
+      "file": "fonts/1e06740a02a443fb7f3eeda8fcaa685a0f6c620e3f01e6666e847295469ce3ad.woff2",
+      "sha256": "1e06740a02a443fb7f3eeda8fcaa685a0f6c620e3f01e6666e847295469ce3ad",
+      "bytes": 40480
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/e9457141811d41ae-s.00tq~sneouii2.woff2",
+      "file": "fonts/8fd95cb66c53d5f263707bab5364437456ffc2d5bb780e7ace86cd56d581823e.woff2",
+      "sha256": "8fd95cb66c53d5f263707bab5364437456ffc2d5bb780e7ace86cd56d581823e",
+      "bytes": 29236
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/71fbf9c08529c2a5-s.0s73vwibz65qg.woff2",
+      "file": "fonts/66e1b8c7c49c283589ec901674bff3688ba36320cad4c29ee9ccf4d03a3a2820.woff2",
+      "sha256": "66e1b8c7c49c283589ec901674bff3688ba36320cad4c29ee9ccf4d03a3a2820",
+      "bytes": 21252
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/e1ccd2766b08c828-s.0dd-~h-3wf1jt.woff2",
+      "file": "fonts/a9149daf82ca5fef1c12bdee492749f493c2e2e431376a72fb9f035e67064573.woff2",
+      "sha256": "a9149daf82ca5fef1c12bdee492749f493c2e2e431376a72fb9f035e67064573",
+      "bytes": 8908
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/ac34884600cd8d5d-s.0q61mniqzdjv_.woff2",
+      "file": "fonts/367df5ed02b082e3fad9615c54f56aa2b5388331257acb22be60c7c0a608e647.woff2",
+      "sha256": "367df5ed02b082e3fad9615c54f56aa2b5388331257acb22be60c7c0a608e647",
+      "bytes": 17280
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/507a47c1876d4ec2-s.0vig0aoy18nm3.woff2",
+      "file": "fonts/55606fbc76dc232c5beb8ef584d7b4f7f76e31a9f27877112e75484356462781.woff2",
+      "sha256": "55606fbc76dc232c5beb8ef584d7b4f7f76e31a9f27877112e75484356462781",
+      "bytes": 20176
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/e7150917543fc9da-s.071m.n3zzn52i.woff2",
+      "file": "fonts/d0d358cfccfcf0e30607d8a0dc7ace0809087f338d7f1f34a2447de0daaac375.woff2",
+      "sha256": "d0d358cfccfcf0e30607d8a0dc7ace0809087f338d7f1f34a2447de0daaac375",
+      "bytes": 23588
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/248e1dc0efc99276-s.p.0ft7o6kv5bp14.woff2",
+      "file": "fonts/af1be39e2ff60ede976bc3a93b9aceb3ac7103207b21a62d1971e3ea8cf95b97.woff2",
+      "sha256": "af1be39e2ff60ede976bc3a93b9aceb3ac7103207b21a62d1971e3ea8cf95b97",
+      "bytes": 97608
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/02046ca7e906ed9f-s.1602kxq-59i~c.woff2",
+      "file": "fonts/7e1822475854e1dee82df16f836b79a59c6630d350b781970c8be782b8793db8.woff2",
+      "sha256": "7e1822475854e1dee82df16f836b79a59c6630d350b781970c8be782b8793db8",
+      "bytes": 33792
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/7c2c7251ac640798-s.0ci7sidzj82wz.woff2",
+      "file": "fonts/f66e5c1890094c8a646b74a27fbd8f15e748003c43575a5ea18b726a7727349f.woff2",
+      "sha256": "f66e5c1890094c8a646b74a27fbd8f15e748003c43575a5ea18b726a7727349f",
+      "bytes": 74940
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/d0daeb77ad486505-s.0jy~hsr~8qg9i.woff2",
+      "file": "fonts/b01aece68a50d45fe0502697b9c927c0c6fac49b4c02587708699675cf263742.woff2",
+      "sha256": "b01aece68a50d45fe0502697b9c927c0c6fac49b4c02587708699675cf263742",
+      "bytes": 70648
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/0797a9ffe47acb65-s.045uve1.n0xw5.woff2",
+      "file": "fonts/53049794c25af8b4a5e2b4b9c2345c47b8f0fdc65ec6e93b18fea74eae2ce956.woff2",
+      "sha256": "53049794c25af8b4a5e2b4b9c2345c47b8f0fdc65ec6e93b18fea74eae2ce956",
+      "bytes": 10872
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/6bbcb5b36acd717c-s.0oz2cuf9udaui.woff2",
+      "file": "fonts/ed391ae49db1a5c477ed280eb6411b4df5ae83324c90fd695f5e1b7331a9cae0.woff2",
+      "sha256": "ed391ae49db1a5c477ed280eb6411b4df5ae83324c90fd695f5e1b7331a9cae0",
+      "bytes": 51604
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/13c8bea787795a91-s.0l3mtu3k~c~p5.woff2",
+      "file": "fonts/70af9f676b2ab2b28a248ec79b498762cc981ec6d52d6a6dc8b42a3ba5c05f50.woff2",
+      "sha256": "70af9f676b2ab2b28a248ec79b498762cc981ec6d52d6a6dc8b42a3ba5c05f50",
+      "bytes": 20028
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/fb34704f4f4f68ab-s.1046u3md2_it8.woff2",
+      "file": "fonts/a0ccd5ee85958452fe9ff5ac9a3188766dd31c73864efda3cbba76188b4e90b0.woff2",
+      "sha256": "a0ccd5ee85958452fe9ff5ac9a3188766dd31c73864efda3cbba76188b4e90b0",
+      "bytes": 99252
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/dc6d2a64e9dbf3bc-s.p.11~i--ovv74c_.woff2",
+      "file": "fonts/afc7a910f4ff04ee2ff7b3a2ef8b24f8340b8ea8d8125f2779f1f0b69d1b56b9.woff2",
+      "sha256": "afc7a910f4ff04ee2ff7b3a2ef8b24f8340b8ea8d8125f2779f1f0b69d1b56b9",
+      "bytes": 35856
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/142d1fb481f1ebcd-s.0bwgdetvyn-85.woff2",
+      "file": "fonts/f3b5593da488fd2dd65c5d91fa89aac8b891c9ef03bf88c8997aa3b9f8e0e269.woff2",
+      "sha256": "f3b5593da488fd2dd65c5d91fa89aac8b891c9ef03bf88c8997aa3b9f8e0e269",
+      "bytes": 12652
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/ec173da4e4ac482c-s.0gbsf1ziwpy8j.woff2",
+      "file": "fonts/4fbef7965ae028d5311a527385a1f40d4b36adcb911d4edb4297f40d30b8b125.woff2",
+      "sha256": "4fbef7965ae028d5311a527385a1f40d4b36adcb911d4edb4297f40d30b8b125",
+      "bytes": 21812
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/26229c3b890d5b41-s.0qywn6e1zlgah.woff2",
+      "file": "fonts/7174158c4f3bc92adcd0801b6190607d74185f859543ac1fc4cab088512ff254.woff2",
+      "sha256": "7174158c4f3bc92adcd0801b6190607d74185f859543ac1fc4cab088512ff254",
+      "bytes": 10836
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/cf1514ba67088a5f-s.15ww0itm2x.2r.woff2",
+      "file": "fonts/d486af5440f16eab4dafcfde2566385cb5a9dd92d542c023aa4ef24825aeab4d.woff2",
+      "sha256": "d486af5440f16eab4dafcfde2566385cb5a9dd92d542c023aa4ef24825aeab4d",
+      "bytes": 24664
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/eca1cc1e672884b5-s.0q4z1slna1oeh.woff2",
+      "file": "fonts/233281c01fdba521af3bb0bd691bf6f49b3e8c06d93d10c8f83f8fe07d8ff75f.woff2",
+      "sha256": "233281c01fdba521af3bb0bd691bf6f49b3e8c06d93d10c8f83f8fe07d8ff75f",
+      "bytes": 14508
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/d829ba9c72f21fd6-s.0y.jwrte-75a4.woff2",
+      "file": "fonts/8d3a44c85efc05510a9cc4406951b861b2f1e9663679ab09947576dbd9e19339.woff2",
+      "sha256": "8d3a44c85efc05510a9cc4406951b861b2f1e9663679ab09947576dbd9e19339",
+      "bytes": 89016
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/05ce0245cbf07d46-s.0n1h9.0sfuk_r.woff2",
+      "file": "fonts/be4f6d04a074f3887553c9b1c09e563470f3fe975456a13fc5bf7e20b5612976.woff2",
+      "sha256": "be4f6d04a074f3887553c9b1c09e563470f3fe975456a13fc5bf7e20b5612976",
+      "bytes": 168144
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/b4e85636e2ca4056-s.p.0c3c6tp9xl371.woff2",
+      "file": "fonts/9f36107f7918309d0ffcc7d12ba636a247af36ba337f91f836173dab66a3b27e.woff2",
+      "sha256": "9f36107f7918309d0ffcc7d12ba636a247af36ba337f91f836173dab66a3b27e",
+      "bytes": 36696
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/41900da7e74536d5-s.15f~5j~qkim3f.woff2",
+      "file": "fonts/4fa50b50997442711873d1c4b7bdcfc94ecc186ecba2aa2004ae44bc10fd78bc.woff2",
+      "sha256": "4fa50b50997442711873d1c4b7bdcfc94ecc186ecba2aa2004ae44bc10fd78bc",
+      "bytes": 27800
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/f813d0b748b050e0-s.0bue79j92ry8p.woff2",
+      "file": "fonts/75aa065e44a7cce68028f92a3060a3118aed66039c32ea3a513d56f6695788ec.woff2",
+      "sha256": "75aa065e44a7cce68028f92a3060a3118aed66039c32ea3a513d56f6695788ec",
+      "bytes": 21708
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/5d3604dad620f8b2-s.0-q.mttzq3gn~.woff2",
+      "file": "fonts/1c809f459336772d1abad4efd30d102a215eb64961de1374d269d4484c9eeb5c.woff2",
+      "sha256": "1c809f459336772d1abad4efd30d102a215eb64961de1374d269d4484c9eeb5c",
+      "bytes": 14724
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/d261779aa92de579-s.08vb0en80h4ak.woff2",
+      "file": "fonts/1b991b83028cf4a39319d76efca132e53fb8bc2b24564172fa1593c8e9e16fe5.woff2",
+      "sha256": "1b991b83028cf4a39319d76efca132e53fb8bc2b24564172fa1593c8e9e16fe5",
+      "bytes": 10340
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/dcd150d580a10316-s.00vt6ovfanaoz.woff2",
+      "file": "fonts/9e1158cec6ca181cd36f97a820a57a46afd8aeedbb75f022716a6e69ee34ec1d.woff2",
+      "sha256": "9e1158cec6ca181cd36f97a820a57a46afd8aeedbb75f022716a6e69ee34ec1d",
+      "bytes": 16408
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/2b4499d915222007-s.0nbtxmb3x1sqz.woff2",
+      "file": "fonts/ffa443a880b36a1a1c223e23b139dba6a35ffa9c3512bfcdaf92b81ae3f5c002.woff2",
+      "sha256": "ffa443a880b36a1a1c223e23b139dba6a35ffa9c3512bfcdaf92b81ae3f5c002",
+      "bytes": 186628
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/aeacf25a943e1f19-s.10y4v8c15go72.woff2",
+      "file": "fonts/c2543ee5f794df8cda2c4b535f640165bff2a9fe200aed3d07e4b95cf2f52d18.woff2",
+      "sha256": "c2543ee5f794df8cda2c4b535f640165bff2a9fe200aed3d07e4b95cf2f52d18",
+      "bytes": 65116
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/1b99372b3eaef0c8-s.p.0gx2haw2tmll8.woff2",
+      "file": "fonts/92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12.woff2",
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12",
+      "bytes": 32228
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/f141b5b7abe57afc-s.p.0-k1k9nod8chc.woff2",
+      "file": "fonts/39184f4d011106f5bfbe3813d3a8c3673663f04a45a9c9f55b1ed15f4d5b1cc9.woff2",
+      "sha256": "39184f4d011106f5bfbe3813d3a8c3673663f04a45a9c9f55b1ed15f4d5b1cc9",
+      "bytes": 30948
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+      "file": "fonts/5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2.woff2",
+      "sha256": "5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2",
+      "bytes": 38460
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/b49b0d9b851e4899-s.0yfy_qj1.2qn0.woff2",
+      "file": "fonts/5628567856d60d714e7a35bcac9e3de08b336d63b12138f61b970990a1ee9547.woff2",
+      "sha256": "5628567856d60d714e7a35bcac9e3de08b336d63b12138f61b970990a1ee9547",
+      "bytes": 20980
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/24ce79ed121239f3-s.0e7.nfwufgbbc.woff2",
+      "file": "fonts/2e164aa29c01fb0886b5b97cb392f24a400c17eab75a064272c2c5efe2b01e38.woff2",
+      "sha256": "2e164aa29c01fb0886b5b97cb392f24a400c17eab75a064272c2c5efe2b01e38",
+      "bytes": 27880
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/65c558afe41e89d6-s.113htgw8u-emy.woff2",
+      "file": "fonts/d7f9db9b1034978ebebdf7312aa4aee55dff3ef6039e7ff71413780bd4a05558.woff2",
+      "sha256": "d7f9db9b1034978ebebdf7312aa4aee55dff3ef6039e7ff71413780bd4a05558",
+      "bytes": 21144
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/b2ea385cb5ae8625-s.0kjod.kaq1k69.woff2",
+      "file": "fonts/9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091.woff2",
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091",
+      "bytes": 14760
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/14e23f9b59180572-s.08.c8psu~gif9.woff2",
+      "file": "fonts/8fa67d5f0ab2a1d0b924729a0411a069b384d7a236edd96a6767ef342a6d048f.woff2",
+      "sha256": "8fa67d5f0ab2a1d0b924729a0411a069b384d7a236edd96a6767ef342a6d048f",
+      "bytes": 9056
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/c825fd02acae0153-s.p.0js52-zd~6bs8.woff2",
+      "file": "fonts/10f1a0ef3f3497901c1c3e9987d0cb97d092a6ce1ff45669a1aed503cf67e6ef.woff2",
+      "sha256": "10f1a0ef3f3497901c1c3e9987d0cb97d092a6ce1ff45669a1aed503cf67e6ef",
+      "bytes": 43120
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/fa0520225c6f3d07-s.p.0_88erakuzr64.woff2",
+      "file": "fonts/c1b6da516e0062e9c2f341b3a51dd2d621d946da72f06c6cfe05fd9d2dd8622d.woff2",
+      "sha256": "c1b6da516e0062e9c2f341b3a51dd2d621d946da72f06c6cfe05fd9d2dd8622d",
+      "bytes": 26636
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/4b825e536f0add60-s.0diytsp97~my7.woff2",
+      "file": "fonts/5730d3e0b43947bf35e7816fdbc1564a3017ba4f9f3e185e91f4095ed6af8838.woff2",
+      "sha256": "5730d3e0b43947bf35e7816fdbc1564a3017ba4f9f3e185e91f4095ed6af8838",
+      "bytes": 26520
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/6c7c54d92ecafd95-s.00sr22ka9ei2v.woff2",
+      "file": "fonts/97aac100e723d66bf1ec1a2fefa395777d005d047823ee432a258de1c14d127c.woff2",
+      "sha256": "97aac100e723d66bf1ec1a2fefa395777d005d047823ee432a258de1c14d127c",
+      "bytes": 8120
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/6e8df35dd937fa7a-s.05uvaxv85y..0.woff2",
+      "file": "fonts/e43b193880fdb1d6adf494192bcdf77b008cafe910b0cb07d44d46a564d1cdae.woff2",
+      "sha256": "e43b193880fdb1d6adf494192bcdf77b008cafe910b0cb07d44d46a564d1cdae",
+      "bytes": 7576
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/fc2699ecc8323b38-s.0gyljc-fku7zg.woff2",
+      "file": "fonts/1c8a26c0ed4312dacc36670714794c9f4b4a0972ccb45f2936646bd8d444d5f8.woff2",
+      "sha256": "1c8a26c0ed4312dacc36670714794c9f4b4a0972ccb45f2936646bd8d444d5f8",
+      "bytes": 18372
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/198d17f2fc7b7e24-s.11r88ahcf73ag.woff2",
+      "file": "fonts/ae1f0cb889737109badd1ad17e1acf8bb0cbdb80e2fc3c9577ac6fd769335939.woff2",
+      "sha256": "ae1f0cb889737109badd1ad17e1acf8bb0cbdb80e2fc3c9577ac6fd769335939",
+      "bytes": 22612
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/bb835a708696869b-s.0b8i86yy3ch4j.woff2",
+      "file": "fonts/efd187f5d8edf6519c273933dc638bbf16ded674f26c295376c9d6f09685babc.woff2",
+      "sha256": "efd187f5d8edf6519c273933dc638bbf16ded674f26c295376c9d6f09685babc",
+      "bytes": 21880
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/38772d1e0cde909c-s.06sf8d84-9n3w.woff2",
+      "file": "fonts/5fdfeaf926cac990770dfa66011bdb87d6b69f43c42aa759dcdcf0a7a197c19a.woff2",
+      "sha256": "5fdfeaf926cac990770dfa66011bdb87d6b69f43c42aa759dcdcf0a7a197c19a",
+      "bytes": 1632
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/ccee61546c0358b7-s.17kgvx8~8.fj6.woff2",
+      "file": "fonts/fab8a0056d92fdd8d64fed4b049744144e1d24d08762c513bff78265299ed7a3.woff2",
+      "sha256": "fab8a0056d92fdd8d64fed4b049744144e1d24d08762c513bff78265299ed7a3",
+      "bytes": 16692
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/f7d6090e8b3debad-s.00qosz~21_9iq.woff2",
+      "file": "fonts/cdd53dc5576a79f35cf280dfbd9c1cb2a5dd2f0ede30afba9b9ccdc7fe12e7d0.woff2",
+      "sha256": "cdd53dc5576a79f35cf280dfbd9c1cb2a5dd2f0ede30afba9b9ccdc7fe12e7d0",
+      "bytes": 24444
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/a0ffaa6a9384d9d3-s.0rpo5i9-tpup~.woff2",
+      "file": "fonts/4813e3dfbbb23708c817ef7fd3fd9c82cd0d33c778def0897f0447f1c364ce64.woff2",
+      "sha256": "4813e3dfbbb23708c817ef7fd3fd9c82cd0d33c778def0897f0447f1c364ce64",
+      "bytes": 13984
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/fad568eea626db0e-s.04s-lri-1fnua.woff2",
+      "file": "fonts/297193369eea600161f4b5219bd7b08850180fcfe0752f1a2eaa436575cd03b7.woff2",
+      "sha256": "297193369eea600161f4b5219bd7b08850180fcfe0752f1a2eaa436575cd03b7",
+      "bytes": 36292
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/8fcf71678f67d0c5-s.0kn0u2cosumsr.woff2",
+      "file": "fonts/2071148c26bd0430cad316373c26db399e0cf8f6275b9e1a2c1b831f05ee7dc3.woff2",
+      "sha256": "2071148c26bd0430cad316373c26db399e0cf8f6275b9e1a2c1b831f05ee7dc3",
+      "bytes": 10572
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/62d4b50592542c9f-s.0id408x23fv8q.woff2",
+      "file": "fonts/32886c5ec61a0d06e5677a98c5ed78a5f1c788c18c5e8d7dcd931c4b6dc19830.woff2",
+      "sha256": "32886c5ec61a0d06e5677a98c5ed78a5f1c788c18c5e8d7dcd931c4b6dc19830",
+      "bytes": 19624
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/572c13468b8cff87-s.0k68dgt5gi4w6.woff2",
+      "file": "fonts/e44224eb71a96cb33bd046ded16a4e22bb441b170bdfbcba0268a754141b97c8.woff2",
+      "sha256": "e44224eb71a96cb33bd046ded16a4e22bb441b170bdfbcba0268a754141b97c8",
+      "bytes": 31472
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2",
+      "file": "fonts/0a44e0bb6ba5c8537e8814c148ef7755f1bce12112361231f595ecc584a18d7a.woff2",
+      "sha256": "0a44e0bb6ba5c8537e8814c148ef7755f1bce12112361231f595ecc584a18d7a",
+      "bytes": 37520
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/5cf8828ea9d4dda3-s.p.01vj161xbdk2k.woff2",
+      "file": "fonts/317b2dafcfcd18ae868e7cb3c5a33a323999bc4c3c400e237801efc2a3a74aac.woff2",
+      "sha256": "317b2dafcfcd18ae868e7cb3c5a33a323999bc4c3c400e237801efc2a3a74aac",
+      "bytes": 34160
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/c492570a33c2511a-s.11do5dj71aso8.woff2",
+      "file": "fonts/f32dd3fe9582bebb93efd811681c670955c3ac6780cdd1adea1ad9ca581d9763.woff2",
+      "sha256": "f32dd3fe9582bebb93efd811681c670955c3ac6780cdd1adea1ad9ca581d9763",
+      "bytes": 2172
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/da2446ec5f26383f-s.10qm9kjx89d83.woff2",
+      "file": "fonts/3c81cc23c315d97e91d07fa69b006cba1267592d0822165e6045dde0eb4e125e.woff2",
+      "sha256": "3c81cc23c315d97e91d07fa69b006cba1267592d0822165e6045dde0eb4e125e",
+      "bytes": 21156
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/8856956fa550053e-s.16up4..pjmmpz.woff2",
+      "file": "fonts/7eea44b5371f1f84d39bad778eed8b9c179bd391fe70177fa13a559024217b6d.woff2",
+      "sha256": "7eea44b5371f1f84d39bad778eed8b9c179bd391fe70177fa13a559024217b6d",
+      "bytes": 32316
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/fe9e8dd4a2ad4385-s.00h-zxwv.ame7.woff2",
+      "file": "fonts/07a6f958db51de42694ef87e2c01b9cf5ee415047b2fd17ab1c313c772a6804e.woff2",
+      "sha256": "07a6f958db51de42694ef87e2c01b9cf5ee415047b2fd17ab1c313c772a6804e",
+      "bytes": 21336
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/2e31362fa3cbeb8b-s.0w0devw5dp5dm.woff2",
+      "file": "fonts/91d28703bda49c4bfc4072b8de79af647fd385ee6ba5782ea4c4784512454697.woff2",
+      "sha256": "91d28703bda49c4bfc4072b8de79af647fd385ee6ba5782ea4c4784512454697",
+      "bytes": 14884
+    },
+    {
+      "url": "https://shadcn-nextjs-aidesk-app-template.vercel.app/_next/static/media/bd177ace3eee3014-s.17l_8hmxirnw8.woff2",
+      "file": "fonts/e77f0a7a71bf848476fd85c91e9ca1b93f6367480150fb0179662a41436dbdb2.woff2",
+      "sha256": "e77f0a7a71bf848476fd85c91e9ca1b93f6367480150fb0179662a41436dbdb2",
+      "bytes": 9848
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwTs572Xtc6ZYQws9YVwnNDTJPax8s3JimW3w.woff2",
+      "file": "fonts/756e8321be6ca8e506c93ac29a5b4b79e508a262d5bdc84d178dd4735c1607ac.woff2",
+      "sha256": "756e8321be6ca8e506c93ac29a5b4b79e508a262d5bdc84d178dd4735c1607ac",
+      "bytes": 8492,
+      "reason": "Public Sans italic rendered by source article blockquotes"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwTs572Xtc6ZYQws9YVwnNDTJLax8s3JimW3w.woff2",
+      "file": "fonts/bbf89d33a9f5a28aee1b31458e66dacb84a64706690655b9853a04bcdf2923f0.woff2",
+      "sha256": "bbf89d33a9f5a28aee1b31458e66dacb84a64706690655b9853a04bcdf2923f0",
+      "bytes": 19292,
+      "reason": "Public Sans italic rendered by source article blockquotes"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwTs572Xtc6ZYQws9YVwnNDTJzax8s3Jik.woff2",
+      "file": "fonts/03c56a19a5ee626ef9007edcfca457e57eda0f5d4c8df0f713fbeb6e155b1b00.woff2",
+      "sha256": "03c56a19a5ee626ef9007edcfca457e57eda0f5d4c8df0f713fbeb6e155b1b00",
+      "bytes": 28356,
+      "reason": "Public Sans italic rendered by source article blockquotes"
+    }
+  ],
+  "status": "source-assets-not-visual-approval",
+  "supplementaryStylesheet": {
+    "url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Code:wght@300..700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&family=Noto+Serif+Georgian:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Orbitron:wght@400..900&family=Creepster&family=Bebas+Neue&family=Figtree:ital,wght@0,300..900;1,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Hind:wght@300;400;500;600;700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Oxanium:wght@200..800&family=Roboto+Slab:wght@100..900&family=Bitter:ital,wght@0,100..900;1,100..900&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Delius+Swash+Caps&family=Gabriela&display=swap",
+    "type": "stylesheet",
+    "sha256": "aece5a702fab59b7cf08e8eda5add64dc4e68b9d7f0e96af5d0707b5db5bca80",
+    "file": "assets/aece5a702fab59b7cf08e8eda5add64dc4e68b9d7f0e96af5d0707b5db5bca80.css",
+    "contentType": "text/css; charset=utf-8"
+  }
+}

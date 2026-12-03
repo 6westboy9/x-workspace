@@ -1,0 +1,16 @@
+{
+  "name": "x-workspace",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @workspace/desktop-electron dev",
+    "dev:renderer": "pnpm --filter @workspace/desktop-electron exec vite",
+    "build": "pnpm --filter @workspace/desktop-electron build",
+    "check": "pnpm --filter @workspace/desktop-electron check",
+    "test:e2e": "pnpm --filter @workspace/desktop-electron test:e2e",
+    "package:mac": "pnpm --filter @workspace/desktop-electron package:mac"
+  }
+}

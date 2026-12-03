@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./tokens.css";
+@import "./fonts.css";
+@source "../";
+@custom-variant dark (&:is(.dark *));
+@theme inline {
+  --font-sans:
+    var(--theme-font-family, "Public Sans Variable"), "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --radius-sm: var(--theme-radius-sm, calc(var(--radius) - 4px));
+  --radius-md: var(--theme-radius-md, calc(var(--radius) - 2px));
+  --radius-lg: var(--radius);
+  --radius-2xl: var(--theme-radius-2xl, calc(var(--radius) + 8px));
+  --radius-3xl: var(--theme-radius-3xl, calc(var(--radius) + 12px));
+  --radius-xl: var(--theme-radius-xl, calc(var(--radius) + 4px));
+}
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+  body {
+    font-family: var(--font-sans);
+    background: var(--background);
+    color: var(--foreground);
+    font-size: var(--theme-font-size, 14px);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  button,
+  a,
+  input {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:disabled {
+    cursor: default;
+    opacity: 0.5;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 20%, transparent);
+  }
+  /* Select 弹层滚动由 Base UI 内部读写 scrollTop 驱动，无法换成 ScrollArea；
+     此处只对齐颜色，宽度使用浏览器 thin 档。 */
+  [data-slot="select-content"] {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Scope pointer semantics to component primitives, including Base UI render composition. */
+@layer base {
+  :is(
+    [data-slot="button"],
+    [data-slot="dialog-trigger"],
+    [data-slot="dialog-close"],
+    [data-slot="sheet-trigger"],
+    [data-slot="sheet-close"],
+    [data-slot="dropdown-menu-trigger"],
+    [data-slot="tooltip-trigger"]
+  ) {
+    cursor: pointer;
+  }
+  :is(
+    [data-slot="button"],
+    [data-slot="dialog-trigger"],
+    [data-slot="dialog-close"],
+    [data-slot="sheet-trigger"],
+    [data-slot="sheet-close"],
+    [data-slot="dropdown-menu-trigger"],
+    [data-slot="tooltip-trigger"]
+  ):is(:disabled, [data-disabled], [aria-disabled="true"]) {
+    cursor: default;
+  }
+}

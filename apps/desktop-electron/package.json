@@ -1,0 +1,39 @@
+{
+  "name": "@workspace/desktop-electron",
+  "private": true,
+  "version": "0.1.0",
+  "author": "X Workspace",
+  "type": "module",
+  "main": "dist-electron/main/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "pnpm check && vite build && node scripts/build-native.mjs",
+    "start": "electron .",
+    "test:e2e": "pnpm build && playwright test",
+    "package:mac": "pnpm build && electron-builder --mac",
+    "format:check": "prettier --check src tests scripts vite.config.ts playwright.config.ts electron-builder.yml tsconfig.json tsconfig.main.json tsconfig.node.json tsconfig.tests.json README.md",
+    "check": "tsc -p tsconfig.json && tsc -p tsconfig.main.json && tsc -p tsconfig.tests.json && tsc -p tsconfig.node.json --noEmit"
+  },
+  "devDependencies": {
+    "@workspace/ui": "workspace:*",
+    "@playwright/test": "^1.64.0",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^6.0.2",
+    "electron": "45.0.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "prettier": "^3.9.10",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16"
+  },
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

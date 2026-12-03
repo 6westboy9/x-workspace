@@ -1,0 +1,28 @@
+.floating-action-button {
+  position: fixed;
+  right: 32px;
+  bottom: 24px;
+  z-index: 50;
+  animation: workspace-heartbeat var(--motion-heartbeat) ease-in-out infinite;
+}
+
+@keyframes workspace-heartbeat {
+  0% {
+    box-shadow: 0 0 0 0 var(--heartbeat-color, var(--primary));
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(var(--heartbeat-scale));
+    box-shadow: 0 0 0 var(--heartbeat-spread) rgb(0 0 0 / 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 rgb(0 0 0 / 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-action-button {
+    animation: none;
+  }
+}

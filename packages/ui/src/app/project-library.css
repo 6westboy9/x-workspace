@@ -1,0 +1,405 @@
+.project-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+.project-switcher {
+  margin-left: calc(var(--spacing) * 3);
+  max-width: 12rem;
+  gap: calc(var(--spacing) * 2);
+}
+.project-switcher > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.library-demo-label {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  margin-left: calc(var(--spacing) * 2);
+}
+.project-library-page {
+  width: 100%;
+  overflow-y: auto;
+  padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 5vw, 5rem) 5rem;
+  background: var(--background);
+}
+.library-intro,
+.library-projects,
+.library-footnote {
+  max-width: 74rem;
+  margin-inline: auto;
+}
+.library-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+.library-status-dot {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background: var(--primary);
+}
+.library-intro h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  margin-top: 1rem;
+  line-height: 1.25;
+}
+.library-intro > p {
+  font-size: 1.125rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.library-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.library-project-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--card);
+  transition: border-color 0.15s;
+}
+.library-project-card:focus-within,
+.library-project-card:hover {
+  border-color: color-mix(in oklab, var(--primary) 50%, var(--border));
+}
+.library-preview {
+  height: 15rem;
+  padding: 2rem 1.75rem;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--muted);
+}
+.preview-label {
+  position: absolute;
+  bottom: 0.6rem;
+  right: 1rem;
+  font-size: 0.625rem;
+  color: var(--muted-foreground);
+}
+.support-preview {
+  display: flex;
+  width: 112%;
+  height: 12.5rem;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 0.5rem 1.5rem
+    color-mix(in oklab, var(--foreground) 6%, transparent);
+  transform: rotate(-2deg);
+  transform-origin: center;
+}
+.preview-rail {
+  width: 2.5rem;
+  background: var(--sidebar);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+.preview-rail svg {
+  width: 1rem;
+  color: var(--primary);
+}
+.preview-rail > span {
+  width: 0.65rem;
+  height: 0.65rem;
+  border: 1px solid var(--muted-foreground);
+  border-radius: 0.15rem;
+  opacity: 0.5;
+}
+.preview-inbox {
+  width: 14rem;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+}
+.preview-inbox > strong {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.preview-conversation {
+  display: flex;
+  align-items: center;
+  padding: 0.7rem 0.6rem;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.preview-conversation.active {
+  background: color-mix(in oklab, var(--primary) 7%, var(--background));
+}
+.preview-conversation i {
+  font-style: normal;
+  font-size: 0.625rem;
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+.preview-conversation b,
+.preview-conversation small {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 500;
+}
+.preview-conversation small {
+  color: var(--muted-foreground);
+  font-size: 0.55rem;
+  margin-top: 0.3rem;
+}
+.preview-conversation em {
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 50%;
+  background: var(--primary);
+  margin-left: auto;
+}
+.preview-reply {
+  padding: 0.75rem;
+  min-width: 9rem;
+  font-size: 0.625rem;
+}
+.preview-reply > span {
+  color: var(--muted-foreground);
+}
+.preview-reply p {
+  background: var(--muted);
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  margin-top: 1rem;
+}
+.preview-reply p + p {
+  background: color-mix(in oklab, var(--primary) 10%, var(--background));
+}
+.preview-reply > div {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+}
+.preview-reply svg {
+  width: 0.65rem;
+}
+.workflow-preview {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1rem;
+  padding: 0.8rem;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  height: 12.5rem;
+  box-shadow: 0 0.5rem 1.5rem
+    color-mix(in oklab, var(--foreground) 6%, transparent);
+  transform: rotate(2deg);
+}
+.preview-run {
+  grid-column: 1/-1;
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  font-size: 0.625rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+.preview-run svg {
+  width: 0.75rem;
+  color: var(--primary);
+}
+.preview-run > span {
+  margin-left: auto;
+  color: var(--muted-foreground);
+}
+.preview-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.preview-flow > span {
+  width: 7rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.625rem;
+}
+.preview-flow > span svg {
+  width: 0.75rem;
+  color: var(--primary);
+}
+.preview-flow > i {
+  width: 1px;
+  height: 0.6rem;
+  background: var(--border);
+}
+.preview-flow .current {
+  border-color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 7%, var(--background));
+}
+.preview-output {
+  border-left: 1px solid var(--border);
+  padding-left: 0.9rem;
+}
+.preview-output small {
+  font-size: 0.55rem;
+  color: var(--muted-foreground);
+}
+.preview-output b {
+  font-size: 0.75rem;
+  display: block;
+  margin: 0.7rem 0;
+  line-height: 1.7;
+}
+.preview-output > span {
+  display: block;
+  height: 0.25rem;
+  border-radius: 1rem;
+  background: var(--muted);
+  margin-bottom: 0.4rem;
+}
+.preview-output > span:last-child {
+  width: 70%;
+}
+.library-project-info {
+  padding: 1.5rem;
+}
+.library-project-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.project-icon {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 9%, var(--background));
+}
+.project-icon svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+.library-project-heading h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.library-project-info > p {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  line-height: 1.8;
+  min-height: 3.2rem;
+}
+.library-project-info > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1.25rem;
+}
+.library-project-info li {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+.project-enter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.125rem;
+}
+.project-enter svg {
+  width: 1rem;
+  height: 1rem;
+}
+.project-enter:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 0.3rem;
+}
+.library-footnote {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  line-height: 1.6;
+}
+.library-not-found {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.5rem;
+  text-align: center;
+}
+.library-not-found h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.library-not-found p {
+  color: var(--muted-foreground);
+}
+@media (max-width: 760px) {
+  .library-projects {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .library-footnote {
+    flex-direction: column;
+  }
+}
+@media (max-width: 520px) {
+  .project-library-application .app-titlebar h1 {
+    display: none;
+  }
+  .project-switcher {
+    margin-left: 0.4rem;
+    max-width: 8rem;
+    padding-inline: 0.4rem;
+  }
+  .library-preview {
+    padding-inline: 1rem;
+  }
+  .project-library-application .app-titlebar > .titlebar-drag-space {
+    min-width: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .library-project-card {
+    transition: none;
+  }
+}

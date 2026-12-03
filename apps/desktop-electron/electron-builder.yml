@@ -1,0 +1,14 @@
+appId: dev.xworkspace.desktop
+productName: X Workspace
+directories:
+  output: release
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+mac:
+  identity: null
+  icon: src/renderer/workspace.svg
+  target:
+    - dmg
+    - dir

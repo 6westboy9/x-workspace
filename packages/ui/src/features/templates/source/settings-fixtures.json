@@ -1,0 +1,588 @@
+{
+  "team": [
+    {
+      "id": "u-aidesk",
+      "name": "Workspace 用户",
+      "email": "demo-u-aidesk@example.com",
+      "initials": "用户",
+      "avatar": "/images/avatars/avatar-1.webp",
+      "role": "Admin",
+      "presence": "online",
+      "status": "active"
+    },
+    {
+      "id": "u-sarah",
+      "name": "陈悦",
+      "email": "demo-u-sarah@example.com",
+      "initials": "陈悦",
+      "avatar": "/images/avatars/avatar-2.webp",
+      "role": "Support Agent",
+      "presence": "online",
+      "status": "active"
+    },
+    {
+      "id": "u-marco",
+      "name": "李明",
+      "email": "demo-u-marco@example.com",
+      "initials": "李明",
+      "avatar": "/images/avatars/avatar-3.webp",
+      "role": "Support Agent",
+      "presence": "away",
+      "status": "active"
+    },
+    {
+      "id": "u-priya",
+      "name": "林晓",
+      "email": "demo-u-priya@example.com",
+      "initials": "林晓",
+      "avatar": "/images/avatars/avatar-4.webp",
+      "role": "Collaborator",
+      "presence": "offline",
+      "status": "active"
+    }
+  ],
+  "currentUser": {
+    "id": "u-aidesk",
+    "name": "Workspace 用户",
+    "email": "demo-u-aidesk@example.com",
+    "initials": "用户",
+    "avatar": "/images/avatars/avatar-1.webp",
+    "role": "Admin",
+    "presence": "online",
+    "status": "active"
+  },
+  "currentUserId": "u-aidesk",
+  "settings": {
+    "appearance": {
+      "accentColor": "#007595",
+      "theme": "light",
+      "background": "gradient",
+      "headerText": "auto",
+      "position": "right",
+      "sideSpacing": 20,
+      "bottomSpacing": 20,
+      "cornerRadius": "lg",
+      "launcherShape": "round",
+      "launcherSize": "md",
+      "launcherIcon": "chat",
+      "showTeammateAvatars": true
+    },
+    "content": {
+      "brandName": "Workspace",
+      "logoUrl": "",
+      "greetingHeadline": "你好！👋",
+      "greetingSubtitle": "欢迎体验 Workspace，有什么可以帮助你？",
+      "replyTimeText": "通常在几分钟内回复（演示）",
+      "conversationButtonText": "发送消息",
+      "teamIntro": "这里是本地演示，不会联系真实客服。",
+      "requireEmail": true,
+      "showKbSearch": true,
+      "showLauncher": true,
+      "showPoweredBy": true,
+      "spaces": {
+        "home": true,
+        "messages": true,
+        "help": true
+      },
+      "externalLinks": [
+        {
+          "id": "link-1",
+          "label": "快速入门",
+          "url": "https://example.com/"
+        },
+        {
+          "id": "link-2",
+          "label": "文档",
+          "url": "https://example.com/"
+        },
+        {
+          "id": "link-3",
+          "label": "社区",
+          "url": "https://example.com/"
+        },
+        {
+          "id": "link-4",
+          "label": "产品计划",
+          "url": "https://example.com/"
+        }
+      ]
+    }
+  },
+  "current": {
+    "planId": "essential",
+    "seats": 1,
+    "seatType": "Full seat",
+    "seatDiscountLabel": "$10.00 off",
+    "discount": -120,
+    "billingCycle": "annual",
+    "subtotal": 348,
+    "periodStart": "2025-12-22",
+    "periodEnd": "2026-12-22",
+    "nextPaymentDate": "2026-12-22"
+  },
+  "profile": {
+    "companyName": "Workspace 演示团队",
+    "companyLocation": "中国上海",
+    "billingContacts": [
+      "hello@example.com",
+      "support@example.com"
+    ]
+  },
+  "plans": [
+    {
+      "id": "essential",
+      "name": "Essential",
+      "pricePerSeat": 29,
+      "originalPricePerSeat": 39,
+      "description": "Boost the support your customers love — perfect for startups and small teams.",
+      "features": [
+        "Shared inbox",
+        "Ticketing system",
+        "Saved replies",
+        "Public help center",
+        "Basic automation",
+        "AI Agent",
+        "Copilot",
+        "AI Compose",
+        "Unlimited articles",
+        "Proactive support"
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced",
+      "pricePerSeat": 85,
+      "originalPricePerSeat": 99,
+      "description": "Scale the personalized support your customers love as your business matures.",
+      "featuresIntro": "Everything in Essential, plus:",
+      "features": [
+        "Team inboxes",
+        "AI Autofill",
+        "Private help center",
+        "Proactive support",
+        "Multilingual help center",
+        "AI Summarize",
+        "Tickets portal",
+        "Side conversations",
+        "Workflows for advanced automation",
+        "20 lite seats"
+      ]
+    },
+    {
+      "id": "expert",
+      "name": "Expert",
+      "pricePerSeat": 132,
+      "originalPricePerSeat": 139,
+      "description": "Maximize your power, speed and flexibility to support your customers and team.",
+      "featuresIntro": "Everything in Advanced, plus:",
+      "features": [
+        "Multiple help centers",
+        "Multibrand messenger",
+        "Real-time dashboard",
+        "Workload management",
+        "SLAs & priority routing",
+        "50 lite seats"
+      ]
+    }
+  ],
+  "usage": {
+    "start": "2026-06-22",
+    "end": "2026-07-22",
+    "currentTotal": 0
+  },
+  "invoices": [
+    {
+      "id": "TFL3NQ65-0003",
+      "status": "paid",
+      "dueDate": "2025-12-22",
+      "total": 348,
+      "balanceDue": 0
+    },
+    {
+      "id": "TFL3NQ65-0002",
+      "status": "paid",
+      "dueDate": "2025-12-22",
+      "total": -5.74,
+      "balanceDue": 0
+    },
+    {
+      "id": "TFL3NQ65-0001",
+      "status": "paid",
+      "dueDate": "2025-11-27",
+      "total": 39,
+      "balanceDue": 0
+    }
+  ],
+  "payment": {
+    "brand": "visa",
+    "last4": "5483",
+    "expMonth": 10,
+    "expYear": 2028
+  },
+  "workspace": {
+    "auth": {
+      "emailPassword": true,
+      "require2fa": false,
+      "googleSso": true,
+      "samlSso": false
+    },
+    "securityContactEmail": "security@example.com",
+    "teammateSessionDuration": "default",
+    "ipAllowlist": {
+      "enabled": false,
+      "ips": ""
+    },
+    "restApiAllowlist": {
+      "enabled": false,
+      "ips": ""
+    }
+  },
+  "data": {
+    "contentRedaction": false,
+    "notificationEmailContent": true,
+    "leadEmailIdentification": true,
+    "crossUserMerging": false,
+    "unverifiedLeadMerging": false
+  },
+  "messenger": {
+    "enforcement": {
+      "web": true,
+      "ios": false,
+      "android": false
+    },
+    "secretKeys": [
+      {
+        "id": "sk-1",
+        "name": "Web 演示",
+        "key": "demo_key_not_for_production_1",
+        "platform": "Web",
+        "createdAt": "2025-11-27T11:33:00.000Z",
+        "lastUsedAt": "2026-07-09T16:41:00.000Z"
+      },
+      {
+        "id": "sk-2",
+        "name": "移动端演示",
+        "key": "demo_key_not_for_production_2",
+        "platform": "All",
+        "createdAt": "2026-02-14T09:12:00.000Z",
+        "lastUsedAt": null
+      }
+    ]
+  },
+  "links": {
+    "untrustedWarnings": true,
+    "maliciousWarnings": true,
+    "policies": [
+      {
+        "id": "lp-d1",
+        "item": "*.example.com",
+        "type": "domain",
+        "action": "trusted",
+        "addedBy": "Workspace 演示团队",
+        "date": null,
+        "isDefault": true
+      },
+      {
+        "id": "lp-d2",
+        "item": "*.example.com",
+        "type": "domain",
+        "action": "trusted",
+        "addedBy": "Workspace 演示团队",
+        "date": null,
+        "isDefault": true
+      },
+      {
+        "id": "lp-d3",
+        "item": "*.example.com",
+        "type": "domain",
+        "action": "trusted",
+        "addedBy": "Workspace 演示团队",
+        "date": null,
+        "isDefault": true
+      },
+      {
+        "id": "lp-1",
+        "item": "*.example.com",
+        "type": "domain",
+        "action": "trusted",
+        "addedBy": "Workspace 演示团队",
+        "date": "2026-05-02T10:00:00.000Z",
+        "isDefault": false
+      },
+      {
+        "id": "lp-2",
+        "item": "*.example.com",
+        "type": "url",
+        "action": "blocked",
+        "addedBy": "Workspace 演示团队",
+        "date": "2026-06-18T14:30:00.000Z",
+        "isDefault": false
+      }
+    ]
+  },
+  "contentRedaction": false,
+  "notificationEmailContent": true,
+  "leadEmailIdentification": true,
+  "crossUserMerging": false,
+  "unverifiedLeadMerging": false,
+  "savedReplies": [
+    {
+      "id": "sr-1",
+      "title": "问候",
+      "body": "你好，这里是 Workspace 演示工作区，请问有什么可以帮助你？"
+    },
+    {
+      "id": "sr-2",
+      "title": "许可说明",
+      "body": "这里展示许可咨询的回复示例，实际许可条款请以正式约定为准。"
+    },
+    {
+      "id": "sr-3",
+      "title": "退款说明",
+      "body": "这是退款流程的演示说明，不会提交真实退款申请。"
+    },
+    {
+      "id": "sr-4",
+      "title": "补充信息",
+      "body": "请补充问题发生的步骤、时间和相关信息，便于进一步核对。"
+    },
+    {
+      "id": "sr-5",
+      "title": "结束会话",
+      "body": "感谢反馈。如有其他问题，可以继续在演示会话中提问。"
+    }
+  ],
+  "tickets": [
+    {
+      "tags": [
+        "account",
+        "auth"
+      ]
+    },
+    {
+      "tags": [
+        "billing",
+        "invoice"
+      ]
+    },
+    {
+      "tags": [
+        "api",
+        "webhooks"
+      ]
+    },
+    {
+      "tags": [
+        "feature-request",
+        "reporting"
+      ]
+    },
+    {
+      "tags": [
+        "migration",
+        "docs"
+      ]
+    },
+    {
+      "tags": [
+        "bug",
+        "theming"
+      ]
+    },
+    {
+      "tags": [
+        "pre-sales",
+        "enterprise"
+      ]
+    },
+    {
+      "tags": [
+        "auth",
+        "security"
+      ]
+    },
+    {
+      "tags": [
+        "billing",
+        "refund"
+      ]
+    },
+    {
+      "tags": [
+        "integrations",
+        "feature-request"
+      ]
+    },
+    {
+      "tags": [
+        "compliance",
+        "gdpr"
+      ]
+    },
+    {
+      "tags": [
+        "bug",
+        "mobile"
+      ]
+    },
+    {
+      "tags": [
+        "pre-sales",
+        "license"
+      ]
+    },
+    {
+      "tags": [
+        "api",
+        "limits"
+      ]
+    },
+    {
+      "tags": [
+        "feedback"
+      ]
+    },
+    {
+      "tags": [
+        "bug",
+        "charts",
+        "safari"
+      ]
+    },
+    {
+      "tags": [
+        "feature-request",
+        "inbox"
+      ]
+    },
+    {
+      "tags": [
+        "auth",
+        "sso"
+      ]
+    },
+    {
+      "tags": [
+        "billing",
+        "account"
+      ]
+    },
+    {
+      "tags": [
+        "onboarding"
+      ]
+    },
+    {
+      "tags": [
+        "spam"
+      ]
+    },
+    {
+      "tags": [
+        "bug",
+        "reports",
+        "timezone"
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "tags": [
+        "pre-sales",
+        "license"
+      ]
+    },
+    {
+      "tags": [
+        "billing",
+        "refund"
+      ]
+    },
+    {
+      "tags": [
+        "spam"
+      ]
+    },
+    {
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "tags": [
+        "pre-sales",
+        "enterprise"
+      ]
+    },
+    {
+      "tags": [
+        "customisation"
+      ]
+    },
+    {
+      "tags": [
+        "pre-sales"
+      ]
+    },
+    {
+      "tags": [
+        "support"
+      ]
+    },
+    {
+      "tags": [
+        "bug",
+        "support"
+      ]
+    },
+    {
+      "tags": [
+        "billing",
+        "invoice"
+      ]
+    },
+    {
+      "tags": [
+        "feedback",
+        "design"
+      ]
+    },
+    {
+      "tags": [
+        "partnership"
+      ]
+    },
+    {
+      "tags": [
+        "customisation",
+        "support"
+      ]
+    },
+    {
+      "tags": [
+        "support"
+      ]
+    },
+    {
+      "tags": [
+        "feature-request"
+      ]
+    },
+    {
+      "tags": [
+        "account",
+        "urgent"
+      ]
+    },
+    {
+      "tags": [
+        "pre-sales"
+      ]
+    },
+    {
+      "tags": [
+        "spam"
+      ]
+    }
+  ]
+}

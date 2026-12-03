@@ -1,0 +1,7 @@
+packages:
+  - apps/desktop-electron
+  - packages/ui
+allowBuilds:
+  electron: true
+  electron-winstaller: true
+  esbuild: true
